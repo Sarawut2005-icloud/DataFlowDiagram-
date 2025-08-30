@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>DFD</title>
+</head>
+<body>
+  <svg viewBox="0 0 794 1123" xmlns="http://www.w3.org/2000/svg">
+  <!-- A4 Paper background -->
+  <rect width="794" height="1123" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+  
+  <!-- Header -->
+  <text x="397" y="50" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">
+    ผังการ ศึกษา กระบวน ระบบงาน
+  </text>
+  <text x="680" y="50" font-size="10" fill="#000000">No. ___</text>
+  <text x="680" y="70" font-size="10" fill="#000000">Date 31 / 08 / 68</text>
+  
+  <!-- Subject Line -->
+  <text x="80" y="100" font-size="12" font-weight="bold" fill="#000000">หัวข้อเรื่อง</text>
+  <line x1="160" y1="100" x2="700" y2="100" stroke="#000000" stroke-width="1"/>
+  <text x="200" y="95" font-size="11" fill="#000000">ระบบการคิดค่าแรงงานพนักงานฝ่ายผลิต</text>
+  
+  <!-- Column Headers -->
+  <rect x="80" y="130" width="634" height="40" fill="none" stroke="#000000" stroke-width="2"/>
+  
+  <!-- Column 1 Header -->
+  <rect x="80" y="130" width="210" height="40" fill="#f8f9fa" stroke="#000000" stroke-width="1"/>
+  <text x="185" y="155" text-anchor="middle" font-size="12" font-weight="bold" fill="#000000">ขั้นเริ่มต้น</text>
+  
+  <!-- Column 2 Header -->
+  <rect x="290" y="130" width="210" height="40" fill="#f8f9fa" stroke="#000000" stroke-width="1"/>
+  <text x="395" y="155" text-anchor="middle" font-size="12" font-weight="bold" fill="#000000">ขั้นดำเนินงาน</text>
+  
+  <!-- Column 3 Header -->
+  <rect x="500" y="130" width="214" height="40" fill="#f8f9fa" stroke="#000000" stroke-width="1"/>
+  <text x="607" y="155" text-anchor="middle" font-size="12" font-weight="bold" fill="#000000">ขั้นสุดท้าย/ผลลัพธ์</text>
+  
+  <!-- Column Dividers -->
+  <line x1="290" y1="170" x2="290" y2="950" stroke="#000000" stroke-width="1"/>
+  <line x1="500" y1="170" x2="500" y2="950" stroke="#000000" stroke-width="1"/>
+  
+  <!-- Column 1 Content -->
+  <!-- พนักงานฝ่ายผลิต -->
+  <ellipse cx="185" cy="220" rx="80" ry="25" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+  <text x="185" y="218" text-anchor="middle" font-size="10" font-weight="bold" fill="#000000">พนักงานฝ่ายผลิต</text>
+  <text x="185" y="230" text-anchor="middle" font-size="8" fill="#000000">Production Staff</text>
+  
+  <!-- Arrow down -->
+  <path d="M 185 245 L 185 280" fill="none" stroke="#000000" stroke-width="2" marker-end="url(#arrow)"/>
+  
+  <!-- รวบรวมบัตรบันทึกเวลา -->
+  <rect x="120" y="285" width="130" height="40" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+  <text x="185" y="300" text-anchor="middle" font-size="9" fill="#000000">รวบรวมบัตรบันทึกเวลา</text>
+  <text x="185" y="315" text-anchor="middle" font-size="8" fill="#000000">Collect Time Cards</text>
+  
+  <!-- Arrow down -->
+  <path d="M 185 325 L 185 360" fill="none" stroke="#000000" stroke-width="2" marker-end="url(#arrow)"/>
+  
+  <!-- บัตรบันทึก (Data Store) -->
+  <rect x="120" y="365" width="130" height="35" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+  <text x="130" y="380" font-size="10" font-weight="bold" fill="#000000">D1</text>
+  <text x="150" y="380" font-size="9" fill="#000000">บัตรบันทึกเวลา</text>
+  <text x="150" y="395" font-size="8" fill="#000000">Time Cards</text>
+  
+  <!-- Arrow to Process -->
+  <path d="M 250 383 L 330 383" fill="none" stroke="#000000" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="290" y="375" text-anchor="middle" font-size="8" fill="#000000">บัตรบันทึกเวลา</text>
+  
+  <!-- End symbol for column 1 -->
+  <path d="M 160 450 L 210 450 L 185 480 Z" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+  <text x="185" y="468" text-anchor="middle" font-size="8" fill="#000000">N</text>
+  
+  <!-- Column 2 Content -->
+  <!-- ผู้ควบคุมงานฝ่ายผลิต -->
+  <ellipse cx="395" cy="220" rx="80" ry="25" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+  <text x="395" y="215" text-anchor="middle" font-size="9" font-weight="bold" fill="#000000">ผู้ควบคุมงาน</text>
+  <text x="395" y="227" text-anchor="middle" font-size="9" font-weight="bold" fill="#000000">ฝ่ายผลิต</text>
+  
+  <!-- Arrow down -->
+  <path d="M 395 245 L 395 280" fill="none" stroke="#000000" stroke-width="2" marker-end="url(#arrow)"/>
+  
+  <!-- Process: ตรวจสอบ -->
+  <rect x="330" y="285" width="130" height="40" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+  <text x="395" y="300" text-anchor="middle" font-size="9" fill="#000000">ตรวจสอบและทบทวน</text>
+  <text x="395" y="315" text-anchor="middle" font-size="8" fill="#000000">Review Time Cards</text>
+  
+  <!-- Arrow down -->
+  <path d="M 395 325 L 395 360" fill="none" stroke="#000000" stroke-width="2" marker-end="url(#arrow)"/>
+  
+  <!-- Decision Diamond -->
+  <path d="M 395 365 L 430 400 L 395 435 L 360 400 Z" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+  <text x="395" y="395" text-anchor="middle" font-size="8" fill="#000000">ถูกต้อง</text>
+  <text x="395" y="407" text-anchor="middle" font-size="8" fill="#000000">ครบถ้วน</text>
+  
+  <!-- Yes path -->
+  <path d="M 430 400 L 470 400" fill="none" stroke="#000000" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="450" y="390" text-anchor="middle" font-size="8" fill="#000000">Y</text>
+  
+  <!-- ส่งไปแผนกบัญชี -->
+  <rect x="330" y="480" width="130" height="40" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+  <text x="395" y="495" text-anchor="middle" font-size="9" fill="#000000">ส่งไปแผนกบัญชี</text>
+  <text x="395" y="510" text-anchor="middle" font-size="8" fill="#000000">Send to Payroll Dept</text>
+  
+  <!-- No path (correction loop) -->
+  <path d="M 360 400 L 320 400 Q 300 400 300 380 Q 300 350 320 350 L 360 350" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="3,3" marker-end="url(#arrow)"/>
+  <text x="280" y="390" text-anchor="middle" font-size="8" fill="#000000">N</text>
+  <text x="280" y="400" text-anchor="middle" font-size="7" fill="#000000">แก้ไข</text>
+  
+  <!-- Arrow to column 3 -->
+  <path d="M 460 500 L 530 500" fill="none" stroke="#000000" stroke-width="2" marker-end="url(#arrow)"/>
+  
+  <!-- Column 3 Content -->
+  <!-- พนักงานแผนกบัญชี -->
+  <ellipse cx="607" cy="220" rx="80" ry="25" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+  <text x="607" y="215" text-anchor="middle" font-size="9" font-weight="bold" fill="#000000">พนักงานแผนก</text>
+  <text x="607" y="227" text-anchor="middle" font-size="9" font-weight="bold" fill="#000000">บัญชีเงินเดือน</text>
+  
+  <!-- Arrow down -->
+  <path d="M 607 245 L 607 280" fill="none" stroke="#000000" stroke-width="2" marker-end="url(#arrow)"/>
+  
+  <!-- Process: บันทึกค่าแรง -->
+  <rect x="540" y="285" width="130" height="40" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+  <text x="605" y="300" text-anchor="middle" font-size="9" fill="#000000">บันทึกค่าแรงในระบบ</text>
+  <text x="605" y="315" text-anchor="middle" font-size="8" fill="#000000">Record Wage Data</text>
+  
+  <!-- Arrow down -->
+  <path d="M 605 325 L 605 360" fill="none" stroke="#000000" stroke-width="2" marker-end="url(#arrow)"/>
+  
+  <!-- Data Store: แฟ้มเงินเดือน -->
+  <rect x="540" y="365" width="130" height="35" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+  <text x="550" y="380" font-size="10" font-weight="bold" fill="#000000">D2</text>
+  <text x="570" y="380" font-size="9" fill="#000000">แฟ้มเงินเดือน</text>
+  <text x="570" y="395" font-size="8" fill="#000000">Payroll File</text>
+  
+  <!-- Arrow down -->
+  <path d="M 605 400 L 605 435" fill="none" stroke="#000000" stroke-width="2" marker-end="url(#arrow)"/>
+  
+  <!-- Process: จัดเก็บบัตร -->
+  <rect x="540" y="440" width="130" height="40" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+  <text x="605" y="455" text-anchor="middle" font-size="9" fill="#000000">จัดเก็บบัตรบันทึกเวลา</text>
+  <text x="605" y="470" text-anchor="middle" font-size="8" fill="#000000">File Time Cards</text>
+  
+  <!-- Arrow down -->
+  <path d="M 605 480 L 605 515" fill="none" stroke="#000000" stroke-width="2" marker-end="url(#arrow)"/>
+  
+  <!-- Data Store: ที่เก็บบัตร -->
+  <rect x="540" y="520" width="130" height="35" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+  <text x="550" y="535" font-size="10" font-weight="bold" fill="#000000">D3</text>
+  <text x="570" y="535" font-size="9" fill="#000000">ที่เก็บบัตรบันทึก</text>
+  <text x="570" y="550" font-size="8" fill="#000000">Filed Time Cards</text>
+  
+  <!-- Arrow down -->
+  <path d="M 605 555 L 605 590" fill="none" stroke="#000000" stroke-width="2" marker-end="url(#arrow)"/>
+  
+  <!-- รายงานผู้บริหาร -->
+  <rect x="540" y="595" width="130" height="40" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+  <text x="605" y="610" text-anchor="middle" font-size="9" fill="#000000">รายงานค่าแรงงาน</text>
+  <text x="605" y="625" text-anchor="middle" font-size="8" fill="#000000">Payroll Report</text>
+  
+  <!-- Arrow down -->
+  <path d="M 605 635 L 605 670" fill="none" stroke="#000000" stroke-width="2" marker-end="url(#arrow)"/>
+  
+  <!-- ผู้บริหาร -->
+  <ellipse cx="605" cy="700" rx="60" ry="25" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+  <text x="605" y="698" text-anchor="middle" font-size="10" font-weight="bold" fill="#000000">ผู้บริหาร</text>
+  <text x="605" y="710" text-anchor="middle" font-size="8" fill="#000000">Management</text>
+  
+  <!-- End symbol -->
+  <path d="M 580 750 L 630 750 L 605 780 Z" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+  <text x="605" y="768" text-anchor="middle" font-size="10" fill="#000000">O</text>
+  
+  <!-- Process Details in Column 2 -->
+  <!-- ผู้ควบคุมงาน box -->
+  <rect x="310" y="540" width="170" height="60" fill="#ffffff" stroke="#000000" stroke-width="1" stroke-dasharray="5,5"/>
+  <text x="395" y="560" text-anchor="middle" font-size="10" font-weight="bold" fill="#000000">ผู้ควบคุมงานฝ่ายผลิต</text>
+  <text x="395" y="575" text-anchor="middle" font-size="9" fill="#000000">Production Supervisor</text>
+  <text x="395" y="590" text-anchor="middle" font-size="8" fill="#000000">ทำการตรวจสอบและคำนวณ</text>
+  
+  <!-- พนักงานบัญชี box -->
+  <rect x="310" y="620" width="170" height="60" fill="#ffffff" stroke="#000000" stroke-width="1" stroke-dasharray="5,5"/>
+  <text x="395" y="640" text-anchor="middle" font-size="10" font-weight="bold" fill="#000000">พนักงานแผนกบัญชี</text>
+  <text x="395" y="655" text-anchor="middle" font-size="9" fill="#000000">Payroll Department</text>
+  <text x="395" y="670" text-anchor="middle" font-size="8" fill="#000000">ใช้โปรแกรมสำเร็จรูป</text>
+  
+  <!-- Left side data flows -->
+  <text x="120" y="270" font-size="8" fill="#000000">บัตรบันทึกเวลา</text>
+  <text x="240" y="370" font-size="8" fill="#000000">รายชื่อ</text>
+  <text x="240" y="380" font-size="8" fill="#000000">พนักงาน</text>
+  
+  <!-- Right side flows -->
+  <text x="520" y="270" font-size="8" fill="#000000">บัตรตรวจสอบแล้ว</text>
+  <text x="520" y="500" font-size="8" fill="#000000">ข้อมูลที่บันทึก</text>
+  <text x="520" y="400" font-size="8" fill="#000000">การดึงข้อมูล</text>
+  
+  <!-- Details Box -->
+  <rect x="80" y="800" width="634" height="120" fill="#f8f9fa" stroke="#000000" stroke-width="1"/>
+  <text x="397" y="825" text-anchor="middle" font-size="12" font-weight="bold" fill="#000000">รายละเอียดกระบวนการ</text>
+  
+  <text x="100" y="850" font-size="10" fill="#000000">1. พนักงานฝ่ายผลิตส่งบัตรบันทึกเวลาให้ผู้ควบคุมงาน</text>
+  <text x="100" y="865" font-size="10" fill="#000000">2. ผู้ควบคุมงานตรวจสอบความถูกต้องและคำนวณยอดรวมเวลาทำงาน 1 สัปดาห์</text>
+  <text x="100" y="880" font-size="10" fill="#000000">3. ส่งบัตรบันทึกเวลาที่ตรวจสอบแล้วไปยังแผนกบัญชีเงินเดือนและค่าแรง</text>
+  <text x="100" y="895" font-size="10" fill="#000000">4. พนักงานแผนกบัญชีใช้โปรแกรมสำเร็จรูปบันทึกข้อมูลค่าแรงในแฟ้มเงินเดือน</text>
+  <text x="100" y="910" font-size="10" fill="#000000">5. จัดเก็บบัตรบันทึกเวลาโดยเรียงตามลำดับตัวอักษร และออกรายงานให้ผู้บริหาร</text>
+  
+  <!-- Technology Box -->
+  <rect x="80" y="940" width="300" height="80" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+  <text x="230" y="960" text-anchor="middle" font-size="11" font-weight="bold" fill="#000000">เทคโนโลยีที่ใช้</text>
+  <text x="100" y="980" font-size="9" fill="#000000">• โปรแกรมสำเร็จรูปสำหรับคำนวณค่าแรง</text>
+  <text x="100" y="995" font-size="9" fill="#000000">• ระบบแฟ้มจัดเก็บเอกสารแบบแมนนวล</text>
+  <text x="100" y="1010" font-size="9" fill="#000000">• ระบบรายงานสำหรับผู้บริหาร</text>
+  
+  <!-- Legend Box -->
+  <rect x="400" y="940" width="314" height="80" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+  <text x="557" y="960" text-anchor="middle" font-size="11" font-weight="bold" fill="#000000">สัญลักษณ์</text>
+  
+  <!-- Legend items -->
+  <ellipse cx="430" cy="980" rx="20" ry="8" fill="none" stroke="#000000" stroke-width="1"/>
+  <text x="460" y="985" font-size="9" fill="#000000">External Entity/Process</text>
+  
+  <rect x="420" y="995" width="30" height="15" fill="none" stroke="#000000" stroke-width="1"/>
+  <text x="460" y="1005" font-size="9" fill="#000000">Activity/Task</text>
+  
+  <path d="M 580 980 L 620 980 L 600 995 Z" fill="none" stroke="#000000" stroke-width="1"/>
+  <text x="640" y="990" font-size="9" fill="#000000">End Point</text>
+  
+  <path d="M 580 1000 L 620 1000" stroke="#000000" stroke-width="1" marker-end="url(#arrow)"/>
+  <text x="640" y="1005" font-size="9" fill="#000000">Data Flow</text>
+  
+  <!-- Arrow marker definition -->
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto" fill="#000000">
+      <polygon points="0 0, 8 3, 0 6"/>
+    </marker>
+  </defs>
+  
+  <!-- Page border -->
+  <rect x="40" y="20" width="714" height="1083" fill="none" stroke="#000000" stroke-width="2"/>
+  
+  <!-- Footer -->
+  <text x="60" y="1090" font-size="9" fill="#000000">สร้างโดย: ระบบงานคอมพิวเตอร์</text>
+  <text x="600" y="1090" font-size="9" fill="#000000">วันที่: 31 สิงหาคม 2568</text>
+</svg>
+</body>
+</html>
